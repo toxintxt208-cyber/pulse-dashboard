@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pulse — panel de datos de ejemplo</title>
+  <meta name="description" content="Panel de ingresos, pedidos y conversión con gráficos, tablas y tres rangos de fechas de ejemplo." data-en-description="Revenue, orders and conversion dashboard with charts, tables and three sample date ranges.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#25262c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232646b8'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='32' font-weight='700' fill='%23fcfaf5' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="theme-dash" data-title-es="Pulse — panel de datos de ejemplo" data-title-en="Pulse — sample data dashboard">
+  <a class="skip-link" href="#demo-main" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
+
+  <header class="demo-bar">
+    <a class="demo-back" href="https://toxintxt208-cyber.github.io/#pulse-title">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>
+      <span data-es="Volver al portafolio" data-en="Back to portfolio">Volver al portafolio</span>
+    </a>
+    <span class="demo-tag"><i aria-hidden="true"></i><span data-es="Demostración conceptual" data-en="Concept demo">Demostración conceptual</span></span>
+    <div class="demo-lang" role="group" aria-label="Seleccionar idioma" data-es-aria="Seleccionar idioma" data-en-aria="Select language">
+      <button type="button" data-demo-lang="es" aria-pressed="true">ES</button>
+      <button type="button" data-demo-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <div class="dash-shell">
+    <aside class="dash-side">
+      <a class="dash-logo" href="#demo-main"><span aria-hidden="true">P</span>Pulse</a>
+
+      <nav class="dash-nav" aria-label="Panel" data-es-aria="Navegación del panel" data-en-aria="Dashboard navigation">
+        <a class="is-active" href="#demo-main" aria-current="location" aria-label="Resumen" data-es-aria="Resumen" data-en-aria="Overview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+          <span data-es="Resumen" data-en="Overview">Resumen</span>
+        </a>
+        <a href="#ingresos" aria-label="Ingresos" data-es-aria="Ingresos" data-en-aria="Revenue">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-6 4 3 5-7 4 4"/><path d="M3 21h18"/></svg>
+          <span data-es="Ingresos" data-en="Revenue">Ingresos</span>
+        </a>
+        <a href="#trafico" aria-label="Tráfico" data-es-aria="Tráfico" data-en-aria="Traffic">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.4"/><path d="M3 20c0-3.2 2.7-5.4 6-5.4s6 2.2 6 5.4"/><path d="M16.5 5.3a3.2 3.2 0 0 1 0 5.4"/><path d="M18 14.8c2.1.6 3.5 2.3 3.5 4.5"/></svg>
+          <span data-es="Tráfico" data-en="Traffic">Tráfico</span>
+        </a>
+        <a href="#canales" aria-label="Canales" data-es-aria="Canales" data-en-aria="Channels">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v5h5"/><path d="M10 13h4"/><path d="M10 17h4"/></svg>
+          <span data-es="Canales" data-en="Channels">Canales</span>
+        </a>
+        <a href="#pedidos" aria-label="Pedidos" data-es-aria="Pedidos" data-en-aria="Orders">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 4.5h12a1 1 0 0 1 1 1V20l-3.5-2-3.5 2-3.5-2L5 20V5.5a1 1 0 0 1 1-1Z"/>
+            <path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h3.5"/>
+          </svg>
+          <span data-es="Pedidos" data-en="Orders">Pedidos</span>
+        </a>
+      </nav>
+
+      <div class="dash-side-foot">
+        <span class="dash-avatar" aria-hidden="true">D</span>
+        <div>
+          <b>Pulse Demo</b>
+          <small data-es="Administrador" data-en="Administrator">Administrador</small>
+        </div>
+      </div>
+    </aside>
+
+    <main tabindex="-1" class="dash-main" id="demo-main">
+      <div class="dash-top">
+        <div>
+          <h1 data-es="Resumen general" data-en="Overview">Resumen general</h1>
+          <p data-es="Datos de ejemplo" data-en="Sample data">Datos de ejemplo</p>
+        </div>
+        <div class="dash-range" role="group" aria-label="Rango de fechas" data-es-aria="Rango de fechas" data-en-aria="Date range" data-range-group hidden>
+          <button type="button" data-range="7d" aria-pressed="false">7D</button>
+          <button type="button" data-range="30d" aria-pressed="true">30D</button>
+          <button type="button" data-range="90d" aria-pressed="false">90D</button>
+        </div>
+      </div>
+
+      <section class="dash-kpis" aria-label="Indicadores principales" data-es-aria="Indicadores principales" data-en-aria="Key metrics">
+        <article class="kpi">
+          <p class="kpi-label" data-es="Ingresos" data-en="Revenue">Ingresos</p>
+          <b class="kpi-value" data-kpi="revenue">$72.860</b>
+          <span class="kpi-delta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg><span data-kpi-delta="revenue">+12,4%</span></span>
+        </article>
+
+        <article class="kpi">
+          <p class="kpi-label" data-es="Pedidos" data-en="Orders">Pedidos</p>
+          <b class="kpi-value" data-kpi="orders">1.684</b>
+          <span class="kpi-delta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg><span data-kpi-delta="orders">+9,6%</span></span>
+        </article>
+
+        <article class="kpi">
+          <p class="kpi-label" data-es="Conversión" data-en="Conversion">Conversión</p>
+          <b class="kpi-value" data-kpi="conversion">4,1%</b>
+          <span class="kpi-delta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg><span data-kpi-delta="conversion">+0,6%</span></span>
+        </article>
+
+        <article class="kpi">
+          <p class="kpi-label" data-es="Cancelación" data-en="Churn">Cancelación</p>
+          <b class="kpi-value" data-kpi="churn">0,9%</b>
+          <span class="kpi-delta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg><span data-kpi-delta="churn">-0,2%</span></span>
+        </article>
+      </section>
+
+      <div class="dash-grid">
+        <section class="panel" id="ingresos" aria-labelledby="revenue-title">
+          <div class="panel-head">
+            <div>
+              <h2 id="revenue-title" data-es="Ingresos por intervalo" data-en="Revenue per interval">Ingresos por intervalo</h2>
+              <p data-period role="status">Últimos 30 días</p>
+            </div>
+            <span class="panel-tag">USD</span>
+          </div>
+          <div class="chart-line">
+            <div class="revenue-plot">
+              <div class="revenue-scale" aria-hidden="true">
+                <span data-revenue-tick>9.000</span>
+                <span data-revenue-tick>6.000</span>
+                <span data-revenue-tick>3.000</span>
+                <span data-revenue-tick>0</span>
+              </div>
+              <svg viewBox="0 0 640 210" preserveAspectRatio="none" role="img" aria-label="Ingresos en USD del periodo seleccionado y del anterior" data-es-aria="Ingresos en USD del periodo seleccionado y del anterior" data-en-aria="Revenue in USD for the selected and previous periods">
+                <defs>
+                  <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-opacity="0.18"/>
+                    <stop offset="100%" stop-opacity="0.02"/>
+                  </linearGradient>
+                </defs>
+                <g class="revenue-grid" stroke-width="1">
+                  <line x1="0" y1="0" x2="640" y2="0" vector-effect="non-scaling-stroke"/>
+                  <line x1="0" y1="70" x2="640" y2="70" vector-effect="non-scaling-stroke"/>
+                  <line x1="0" y1="140" x2="640" y2="140" vector-effect="non-scaling-stroke"/>
+                  <line x1="0" y1="210" x2="640" y2="210" vector-effect="non-scaling-stroke"/>
+                </g>
+                <path data-revenue-area d="M0 125 L58 93 L116 107 L175 69 L233 81 L291 52 L349 91 L407 44 L465 60 L524 32 L582 50 L640 16 L640 210 L0 210 Z" fill="url(#areaFill)"/>
+                <path data-revenue-line d="M0 125 L58 93 L116 107 L175 69 L233 81 L291 52 L349 91 L407 44 L465 60 L524 32 L582 50 L640 16" fill="none" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+                <path data-revenue-previous d="M0 140 L58 122 L116 111 L175 91 L233 107 L291 76 L349 89 L407 76 L465 65 L524 49 L582 56 L640 27" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" vector-effect="non-scaling-stroke"/>
+              </svg>
+            </div>
+            <div class="chart-legend">
+              <span><i aria-hidden="true"></i><span data-es="Este periodo" data-en="This period">Este periodo</span></span>
+              <span><i class="is-alt" aria-hidden="true"></i><span data-es="Periodo anterior" data-en="Previous period">Periodo anterior</span></span>
+            </div>
+            <details class="revenue-details">
+              <summary data-es="Ver importes por intervalo" data-en="View amounts by interval">Ver importes por intervalo</summary>
+              <div class="table-wrap">
+                <table class="dash-table">
+                  <caption data-es="Ingresos en USD" data-en="Revenue in USD">Ingresos en USD</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col" data-es="Intervalo" data-en="Interval">Intervalo</th>
+                      <th scope="col" data-es="Este periodo" data-en="This period">Este periodo</th>
+                      <th scope="col" data-es="Periodo anterior" data-en="Previous period">Periodo anterior</th>
+                    </tr>
+                  </thead>
+                  <tbody data-revenue-values>
+                    <tr><th scope="row">1</th><td><data value="3639">$3.639</data></td><td><data value="3019">$3.019</data></td></tr>
+                    <tr><th scope="row">2</th><td><data value="5025">$5.025</data></td><td><data value="3774">$3.774</data></td></tr>
+                    <tr><th scope="row">3</th><td><data value="4418">$4.418</data></td><td><data value="4246">$4.246</data></td></tr>
+                    <tr><th scope="row">4</th><td><data value="6064">$6.064</data></td><td><data value="5095">$5.095</data></td></tr>
+                    <tr><th scope="row">5</th><td><data value="5545">$5.545</data></td><td><data value="4435">$4.435</data></td></tr>
+                    <tr><th scope="row">6</th><td><data value="6758">$6.758</data></td><td><data value="5756">$5.756</data></td></tr>
+                    <tr><th scope="row">7</th><td><data value="5111">$5.111</data></td><td><data value="5190">$5.190</data></td></tr>
+                    <tr><th scope="row">8</th><td><data value="7104">$7.104</data></td><td><data value="5756">$5.756</data></td></tr>
+                    <tr><th scope="row">9</th><td><data value="6411">$6.411</data></td><td><data value="6227">$6.227</data></td></tr>
+                    <tr><th scope="row">10</th><td><data value="7624">$7.624</data></td><td><data value="6888">$6.888</data></td></tr>
+                    <tr><th scope="row">11</th><td><data value="6844">$6.844</data></td><td><data value="6605">$6.605</data></td></tr>
+                    <tr><th scope="row">12</th><td><data value="8317">$8.317</data></td><td><data value="7831">$7.831</data></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <section class="panel" id="trafico" aria-labelledby="traffic-title">
+          <div class="panel-head">
+            <div>
+              <h2 id="traffic-title" data-es="Origen del tráfico" data-en="Traffic source">Origen del tráfico</h2>
+              <p data-es="Visitas del periodo seleccionado" data-en="Visits in the selected period">Visitas del periodo seleccionado</p>
+            </div>
+          </div>
+          <div class="donut-wrap">
+            <div class="donut" aria-hidden="true" data-traffic-donut>
+              <b data-traffic-leading>62%</b>
+              <small data-es="Directo" data-en="Direct">Directo</small>
+            </div>
+            <div class="donut-legend">
+              <span><i aria-hidden="true"></i><span data-es="Directo" data-en="Direct">Directo</span> <b data-traffic-share>62%</b></span>
+              <span><i class="c2" aria-hidden="true"></i><span data-es="Búsqueda" data-en="Search">Búsqueda</span> <b data-traffic-share>22%</b></span>
+              <span><i class="c3" aria-hidden="true"></i><span data-es="Redes" data-en="Social">Redes</span> <b data-traffic-share>16%</b></span>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" id="canales" aria-labelledby="channel-title">
+          <div class="panel-head">
+            <div>
+              <h2 id="channel-title" data-es="Ventas por canal" data-en="Sales by channel">Ventas por canal</h2>
+              <p data-es="Ingresos por origen de la venta" data-en="Revenue by sales source">Ingresos por origen de la venta</p>
+            </div>
+            <span class="panel-tag">USD</span>
+          </div>
+          <ul class="sales-channels" role="list">
+            <li data-sales-channel>
+              <div class="sales-bar" aria-hidden="true"><span style="--h: 100%"></span></div>
+              <span data-es="Directo" data-en="Direct">Directo</span>
+              <data value="34973">$34.973</data>
+            </li>
+            <li data-sales-channel>
+              <div class="sales-bar" aria-hidden="true"><span style="--h: 56.25%"></span></div>
+              <span data-es="Búsqueda" data-en="Search">Búsqueda</span>
+              <data value="19672">$19.672</data>
+            </li>
+            <li data-sales-channel>
+              <div class="sales-bar" aria-hidden="true"><span style="--h: 35.42%"></span></div>
+              <span data-es="Redes" data-en="Social">Redes</span>
+              <data value="12386">$12.386</data>
+            </li>
+            <li data-sales-channel>
+              <div class="sales-bar" aria-hidden="true"><span style="--h: 16.67%"></span></div>
+              <span data-es="Referidos" data-en="Referrals">Referidos</span>
+              <data value="5829">$5.829</data>
+            </li>
+          </ul>
+        </section>
+
+        <section class="panel" id="pedidos" aria-labelledby="orders-title">
+          <div class="panel-head">
+            <div>
+              <h2 id="orders-title" data-es="Últimos pedidos" data-en="Recent orders">Últimos pedidos</h2>
+              <p data-es="Muestra de pedidos del periodo seleccionado" data-en="Sample orders from the selected period">Muestra de pedidos del periodo seleccionado</p>
+            </div>
+          </div>
+          <div class="table-wrap" tabindex="0" role="region" aria-labelledby="orders-title">
+            <table class="dash-table">
+              <thead>
+                <tr>
+                  <th scope="col" data-es="Pedido" data-en="Order">Pedido</th>
+                  <th scope="col" data-es="Cliente" data-en="Customer">Cliente</th>
+                  <th scope="col" data-es="Estado" data-en="Status">Estado</th>
+                  <th scope="col" data-es="Total" data-en="Total">Total</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-order-age="1">
+                  <td>#2841</td>
+                  <td data-es="Cliente 01" data-en="Customer 01">Cliente 01</td>
+                  <td><span class="status ok"><i aria-hidden="true"></i><span data-es="Pagado" data-en="Paid">Pagado</span></span></td>
+                  <td>$128</td>
+                </tr>
+                <tr data-order-age="3">
+                  <td>#2840</td>
+                  <td data-es="Cliente 02" data-en="Customer 02">Cliente 02</td>
+                  <td><span class="status ok"><i aria-hidden="true"></i><span data-es="Pagado" data-en="Paid">Pagado</span></span></td>
+                  <td>$64</td>
+                </tr>
+                <tr data-order-age="12">
+                  <td>#2839</td>
+                  <td data-es="Cliente 03" data-en="Customer 03">Cliente 03</td>
+                  <td><span class="status wait"><i aria-hidden="true"></i><span data-es="Pendiente" data-en="Pending">Pendiente</span></span></td>
+                  <td>$212</td>
+                </tr>
+                <tr data-order-age="22">
+                  <td>#2838</td>
+                  <td data-es="Cliente 04" data-en="Customer 04">Cliente 04</td>
+                  <td><span class="status ok"><i aria-hidden="true"></i><span data-es="Pagado" data-en="Paid">Pagado</span></span></td>
+                  <td>$89</td>
+                </tr>
+                <tr data-order-age="46" hidden>
+                  <td>#2837</td>
+                  <td data-es="Cliente 05" data-en="Customer 05">Cliente 05</td>
+                  <td><span class="status ok"><i aria-hidden="true"></i><span data-es="Pagado" data-en="Paid">Pagado</span></span></td>
+                  <td>$153</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <p class="d-note" style="margin-top: 16px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>
+        <span data-es="Demostración conceptual. Los datos, nombres y métricas son ficticios y no representan a una empresa real." data-en="Concept demo. All data, names and metrics are fictional and do not represent a real company.">Demostración conceptual. Los datos, nombres y métricas son ficticios y no representan a una empresa real.</span>
+      </p>
+    </main>
+  </div>
+
+  <footer class="demo-footer">
+    <div class="d-wrap demo-footer-in">
+      <p data-es="Pulse es una interfaz de ejemplo creada para mostrar diseño de producto y visualización de datos." data-en="Pulse is a sample interface created to showcase product design and data visualization.">Pulse es una interfaz de ejemplo creada para mostrar diseño de producto y visualización de datos.</p>
+      <p class="demo-footer-links">
+        <a href="https://toxintxt208-cyber.github.io/#pulse-title" data-es="Volver al portafolio" data-en="Back to portfolio">Volver al portafolio</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
